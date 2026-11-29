@@ -434,7 +434,7 @@ name(mcWeather)
 The states, and the transition matrix accordingly, can be sorted alphabetically:
 
 ```{r sortMethod}
-markovchain:::sort(mcWeather)
+sort(mcWeather)
 ```
 
 Transition probabilities can be accessed directly through the `transitionProbability` method and the `"["` method.
@@ -1240,7 +1240,7 @@ $\pi$ fixed: this extension is specific to the package.
 
 For the weather chain the three answers differ:
 
-```{r closest-reversible-frobenius}
+```{r closest-reversible-frobenius, eval = requireNamespace("quadprog", quietly = TRUE)}
 weatherFrobenius <- closestReversible(mcWeather, norm = "frobenius")
 set.seed(2)
 weatherFree <- closestReversible(mcWeather, "free", norm = "frobenius")

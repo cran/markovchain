@@ -1,7 +1,7 @@
 Package: markovchain
 Type: Package
 Title: Easy Handling Discrete Time Markov Chains
-Version: 1.2.1
+Version: 1.2.3
 Authors@R: c(
     person("Giorgio Alfredo", "Spedicato", role = c("aut", "cre"),
       email = "spedicato_giorgio@yahoo.it",comment = c(ORCID = "0000-0002-0315-8888")),
@@ -15,7 +15,8 @@ Authors@R: c(
     person("Richèl J.C.", "Bilderbeek", role = "ctb", comment = c(ORCID = "0000-0003-1107-7049")),
     person("Daniel", "Ebbert", email = "daniel@ebbert.nrw", role = "ctb", comment = c(ORCID = "0000-0003-3666-7205")),
     person("Shreyash", "Maheshwari", email = "coolshreysh1000@gmail.com", role = "ctb"),
-    person("Reinhold", "Koch", role = "ctb")
+    person("Reinhold", "Koch", role = "ctb"),
+    person("Chen-Yang", "Su", email = "cysu@stanford.edu", role = "ctb", comment = c(ORCID = "0000-0001-6071-4660"))
   )
 Maintainer: Giorgio Alfredo Spedicato <spedicato_giorgio@yahoo.it>
 Description: Functions and S4 classes to create, manage and analyse discrete
@@ -46,7 +47,21 @@ BugReports: https://github.com/spedygiorgio/markovchain/issues
 URL: https://github.com/spedygiorgio/markovchain/
 NeedsCompilation: yes
 Config/roxygen2/version: 8.1.1
-Packaged: 2026-11-22 20:40:16 UTC; Utente
+Collate: 'RcppExports.R' 'classesAndMethods.R' 'aggregateStates.R'
+        'autoplot.R' 'bootstrapProperties.R' 'chainComparison.R'
+        'chainTransforms.R' 'closestReversible.R'
+        'ctmcClassesAndMethods.R' 'ctmcFit-doc.R' 'ctmcProbabilistic.R'
+        'data.R' 'dynamics.R' 'eigenCache.R' 'entropyRate.R'
+        'fitHigherOrder.R' 'fitMTD.R' 'fittingFunctions.R'
+        'fundamentalMatrix.R' 'generators.R' 'graphExport.R'
+        'higherOrderPredict.R' 'hommc.R' 'independenceTest.R'
+        'kemeny.R' 'markovchain.R' 'markovchainFitAbsorbing.R'
+        'matlab_package_functions.R' 'mixingDiagnostics.R'
+        'plotSequence.R' 'probabilistic.R' 'quadrature.R' 'random.R'
+        'selectOrder.R' 'sensitivity.R' 'serialization.R'
+        'spectralDiagnostics.R' 'statisticalTests.R'
+        'supplementaryPlot.R' 'utils.R' 'zzz.R' 'zzz_reachability.R'
+Packaged: 2026-11-29 19:01:11 UTC; Utente
 Author: Giorgio Alfredo Spedicato [aut, cre] (ORCID:
     <https://orcid.org/0000-0002-0315-8888>),
   Tae Seung Kang [aut],
@@ -61,6 +76,7 @@ Author: Giorgio Alfredo Spedicato [aut, cre] (ORCID:
     <https://orcid.org/0000-0003-1107-7049>),
   Daniel Ebbert [ctb] (ORCID: <https://orcid.org/0000-0003-3666-7205>),
   Shreyash Maheshwari [ctb],
-  Reinhold Koch [ctb]
+  Reinhold Koch [ctb],
+  Chen-Yang Su [ctb] (ORCID: <https://orcid.org/0000-0001-6071-4660>)
 Repository: CRAN
-Date/Publication: 2026-11-22 23:00:09 UTC
+Date/Publication: 2026-11-29 20:10:02 UTC

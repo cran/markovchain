@@ -99,7 +99,7 @@ name(mcWeather) <- "New Name"
 name(mcWeather)
 
 ## ----sortMethod---------------------------------------------------------------
-markovchain:::sort(mcWeather)
+sort(mcWeather)
 
 ## ----transProb----------------------------------------------------------------
 transitionProbability(mcWeather, "cloudy", "rain")
@@ -413,7 +413,7 @@ weatherReversible$distance
 steadyStates(mcWeather)
 steadyStates(weatherReversible$chain) # unchanged
 
-## ----closest-reversible-frobenius---------------------------------------------
+## ----closest-reversible-frobenius, eval = requireNamespace("quadprog", quietly = TRUE)----
 weatherFrobenius <- closestReversible(mcWeather, norm = "frobenius")
 set.seed(2)
 weatherFree <- closestReversible(mcWeather, "free", norm = "frobenius")
